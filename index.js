@@ -8,6 +8,6 @@ function showMessage() {
     }
 
     document.getElementById("result").innerHTML =
-        "Welcome " + username + "!";
+        "Welcome " + username + "!. you belong in "+ city + " City";
 
 }
